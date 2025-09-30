@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Auto Slideshow</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; }
+    .slide {
+      display: none;
+      font-size: 24px;
+      padding: 20px;
+    }
+    .active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide active">✅ PROGRAM PENANDA ARAS PPD SEGAMAT<br>📌 30/09/2025 - 01/10/2025</div>
+  <div class="slide">🗓️ SELASA - RABU<br>AGENDA HARIAN<br>📍 PPD SEGAMAT</div>
+  <div class="slide">🕒 08:00 AM<br>👤 SITI ZAINAB<br>👤 NURUL FAREHA</div>
+  <div class="slide">👤 REMY AZMAN<br>👤 MOHAMMAD FIRDHAUS<br>👤 MOHAMAD AZHAR</div>
+
+  <script>
+    let slides = document.getElementsByClassName("slide");
+    let index = 0;
+    setInterval(() => {
+      slides[index].classList.remove("active");
+      index = (index + 1) % slides.length;
+      slides[index].classList.add("active");
+    }, 5000); // tukar setiap 5 saat
+  </script>
+</body>
+</html>
